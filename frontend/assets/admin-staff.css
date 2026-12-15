@@ -1,0 +1,7 @@
+.staff-salary{font-weight:700;color:#202124;white-space:nowrap}
+.staff-manager-link,.staff-subordinate-link{color:#8c672e;text-decoration:none;font-weight:700}
+.staff-manager-link:hover,.staff-subordinate-link:hover{color:#62451b;text-decoration:underline}
+.staff-subordinate-email{font-size:11px!important;font-weight:500!important;letter-spacing:0!important;color:#73746f!important}
+.staff-form-panel{max-width:860px}
+.staff-readonly-field{display:flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid #e4e2dd;border-radius:8px;background:#f7f6f3;color:#555651;font-size:13px;font-weight:600;box-sizing:border-box;overflow-wrap:anywhere}
+.staff-form-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid var(--ap-line)}

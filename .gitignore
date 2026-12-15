@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+/vendor/
+/backend/vendor/
+/backend/storage/category_metadata.json
+/frontend/node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
